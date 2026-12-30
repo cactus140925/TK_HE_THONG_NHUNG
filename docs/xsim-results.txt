@@ -1,0 +1,6 @@
+Time resolution is 1 ps
+Note: PASS AXI skew, strobes, stalls, invalid offsets, buttons and lap
+Time: 4566 ns  Iteration: 0  Process: /tb_stopwatch/line__21  File: C:/Stopwatch_Lab28/sim/tb_stopwatch.vhd
+Note: PASS 00:00.99, 00:59.99, 01:00.01 and 99:59.99 rollover
+Time: 60004956 ns  Iteration: 0  Process: /tb_stopwatch/line__21  File: C:/Stopwatch_Lab28/sim/tb_stopwatch.vhd
+$finish called at time : 60004956 ns : File "C:/Stopwatch_Lab28/sim/tb_stopwatch.vhd" Line 107
